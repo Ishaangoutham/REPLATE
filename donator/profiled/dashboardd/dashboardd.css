@@ -1,0 +1,168 @@
+body{
+    background-color: rgb(228, 252, 223);
+    width: 100%;
+    overflow-x: hidden;
+}
+nav{
+    display:flex;
+    background-color: aliceblue;
+    color: rgb(0, 35, 0);
+    margin-left: -9px;
+    margin-top: -8px;
+    padding: 0%;
+    font-family: "audiowide";
+    height:min-content;
+}
+nav h1{
+    margin-inline: 20px;
+}
+nav h2{
+    padding-top: 2px;
+    margin-left: 50px;
+    margin-right:900px;
+    font-size:25px;
+}
+nav svg{
+    width: 38px;
+    margin: 20px;
+}
+#sb{
+    margin-left: -9px;
+    width: fit-content;
+    height: 660px;
+    padding-top: 25px;
+    background-color: aliceblue;
+}
+.p{
+    display: flex;
+    margin-inline: 20px;
+    gap: 20px;
+    padding-inline: 13px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    color: rgb(16, 85, 0);
+}
+#p2{
+    color: rgb(7, 43, 0);
+    background-color: rgb(198, 254, 233);
+}
+.p a h3{
+    color: rgb(16, 85, 0);
+}
+.p svg{
+    width: 35px;
+    fill: rgb(16, 85, 0);
+}
+.p:hover{
+    color: rgb(7, 43, 0);
+    background-color: rgb(198, 254, 233);
+    fill:  rgb(7, 43, 0);
+}
+#s{
+    margin-top: 250px;
+}
+#s a h3{
+    color: rgb(16, 85, 0);
+}
+#ob{
+    margin-top: -680px;
+    margin-left: 210px;
+}
+#mb{
+    display: flex;
+    border-radius:30px ;
+    height:fit-content;
+    width: 1020px;
+    padding-block: 0px;
+    margin-left: 100px;
+    margin-top: 40px;
+    padding-inline: 50px;
+    background-color: rgb(8, 55, 23);
+    color: aliceblue;
+    padding-bottom: 20px;
+}
+#mb1{
+    width: 600px;
+}
+#mb1 h1{
+    font-family:"audiowide";
+    font-size:52px;
+    font-weight: bolder;
+}
+#mb h2{
+    margin-top: -28px;
+    font-family:"nunito";
+    margin-left: 40px;
+    font-weight:bold;
+    font-size:24px;
+}
+#mb2 img{
+    width:350px;
+    border-radius: 40px;
+    margin-left: 100px;
+    margin-top:80px;
+    opacity: 85%;
+}
+#db1{
+    padding-inline: 20px;
+    padding-block: 10px;
+    border-radius: 20px;
+    margin-top: 30px;
+    margin-left: 128px;
+    width: 650px;
+    font-size:25px;
+    background-color: rgb(255, 255, 255);
+    font-family: "nunito";
+}
+#db1 h3{
+    margin-top:8px;
+    font-size: 30px;
+    font-weight: bolder;
+    color: rgb(0, 51, 33);
+}
+#db1 h4{
+    margin-left: 20px;
+    margin-top:-20px;
+    font-size: 20px;
+    font-weight:bolder;
+    color: rgb(1, 57, 10);
+}
+#db2{
+    height: fit-content;
+    border: 1px solid black;
+    margin-left: 40px;
+    margin-top: 30px;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: rgb(8, 55, 23);
+}
+#db2 h3{
+    font-size:30px;
+    margin-top: 0px;
+    margin-left: 55px;
+    color: aliceblue;
+}
+#db2 button{
+    display: flex;
+    align-items: center;
+    margin-bottom: 14px;
+    border-radius: 8px;
+    border: transparent;
+    padding-inline:22px ;
+    padding-block: 8px;
+    color:  rgb(8, 55, 23);
+    cursor: pointer;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    font-size: 20px;
+    font-weight: bolder;
+}
+#b svg{
+    width: 30px;
+    margin-left: 10px;
+    fill:  rgb(8, 55, 23);
+}
+#db{
+    display: flex;
+}

@@ -1,0 +1,108 @@
+body{
+    background-color: rgb(242, 255, 240);
+    width: 100%;
+    overflow: hidden;
+}
+nav{
+    display:flex;
+    background-color: aliceblue;
+    color: rgb(0, 55, 0);
+    margin-left: -9px;
+    margin-top: -8px;
+    padding: 0%;
+    font-family: "audiowide";
+    height:min-content;
+}
+nav h1{
+    margin-inline: 20px;
+}
+nav h2{
+    padding-top: 2px;
+    margin-left: 50px;
+    margin-right:900px;
+    font-size:25px;
+}
+nav svg{
+    width: 38px;
+    margin: 20px;
+}
+#sb{
+    margin-left: -9px;
+    width: fit-content;
+    height: 1380px;
+    padding-top: 25px;
+    background-color: aliceblue;
+}
+.p{
+    display: flex;
+    margin-inline: 20px;
+    gap: 20px;
+    padding-inline: 13px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    color: rgb(16, 85, 0);
+}
+.p svg{
+    width: 35px;
+    fill: rgb(16, 85, 0);
+}
+.p:hover{
+    color: rgb(7, 43, 0);
+    background-color: rgb(198, 254, 233);
+}
+#s{
+    margin-top: 250px;
+}
+#nb{
+    margin-top: -1404px;
+    margin-left: 210px;
+}
+.cc{
+    border-radius: 20px;
+    width: fit-content;
+    padding: 20px;
+    margin-left: 380px;
+    margin-block:20px;
+    background-color: rgb(226, 255, 245);
+}
+.cc h3{
+    font-family: "audiowide";
+    margin-left: 50px;
+    margin-block:-5px ;
+    color: rgb(1, 56, 8);
+    font-size:30px;
+}
+.z{
+    font-family: "nunito";
+    font-size: 20px;
+    background-color: rgb(199, 255, 235);
+    width: 280px;
+    font-weight: bold;
+    color: rgb(2, 48, 12);
+    padding-inline:20px ;
+    padding-block:1px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+.dc{
+    margin-top:10px;
+    margin-left: 70px;
+    color: rgb(112, 111, 111);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-bottom: -8px;
+    font-weight: bolder;
+}
+.es{
+    font-family:"audiowide";
+    font-size:25px ;
+    margin-left: 350px;
+    margin-top: 200px;
+    color: rgb(0, 47, 47);
+}
+.ln{
+    font-family:"audiowide";
+    font-size:30px ;
+    margin-left: 430px;
+    margin-top: 250px;
+}

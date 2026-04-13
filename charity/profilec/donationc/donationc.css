@@ -1,0 +1,196 @@
+body{
+    background-color: rgb(242, 255, 240);
+    width: 100%;
+    overflow-x: hidden;
+}
+nav{
+    display:flex;
+    background-color: aliceblue;
+    color: rgb(0, 55, 0);
+    margin-left: -9px;
+    margin-top: -8px;
+    padding: 0%;
+    font-family: "audiowide";
+    height:min-content;
+}
+nav h1{
+    margin-inline: 20px;
+}
+nav h2{
+    padding-top: 2px;
+    margin-left: 50px;
+    margin-right:900px;
+    font-size:25px;
+}
+nav svg{
+    width: 38px;
+    margin: 20px;
+}
+#sb{
+    margin-left: -9px;
+    width: fit-content;
+    height:650px;
+    padding-top: 25px;
+    background-color: aliceblue;
+}
+.p{
+    display: flex;
+    margin-inline: 20px;
+    gap: 20px;
+    padding-inline: 13px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    color: rgb(16, 85, 0);
+}
+#p2{
+    color: rgb(7, 43, 0);
+    background-color: rgb(198, 254, 233);
+}
+.p svg{
+    width: 35px;
+    fill: rgb(16, 85, 0);
+}
+.p:hover{
+    color: rgb(7, 43, 0);
+    background-color: rgb(198, 254, 233);
+}
+#s{
+    margin-top: 250px;
+}
+#ob{
+    display: grid;
+    margin-top: 20px;
+    margin-left: 230px;
+    padding-bottom: 20px;
+    width: 1285px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 40px;
+}
+#f{
+    width: 1292px;
+    margin-left: 200px;
+    margin-top: -676px;
+    padding: 10px;
+    background-color: rgb(229, 243, 255);
+    height:40px;
+}
+#search{
+    height: 30px;
+    margin-top: 5px;
+    margin-left: 20px;
+    margin-right:20px;
+    border: none;
+    border-radius: 20px;
+    width: 200px;
+    padding-inline: 10px;
+}
+#types{
+    margin-left: 390px;
+    margin-right: 20px;
+    height: 25px;
+    padding-inline: 10px;
+    cursor: pointer;
+    background-color: rgb(239, 255, 245);
+}
+#Fg{
+    margin-right: 20px;
+    height: 25px;
+    padding-inline: 10px;
+    cursor: pointer;
+    background-color: rgb(239, 255, 245);
+}
+#so{
+    margin-right: 20px;
+    height: 25px;
+    padding-inline: 10px;
+    cursor: pointer;
+    background-color: rgb(239, 255, 245);
+}
+#cs{
+    height: 30px;
+    margin-right: 20px;
+    border: none;
+    border-radius: 20px;
+    width: 200px;
+    padding-inline: 10px;  
+}
+.ld{
+    margin-top: 200px;
+    margin-left: 300px;
+    width: 800px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: rgb(0, 66, 66);
+    font-size: 25px;
+}
+.donc{
+    width:350px;
+    border-radius: 25px;
+    padding: 20px;
+    background-color: rgb(227, 255, 233);
+    margin:8px;
+}
+.ch h2{
+    font-family: "audiowide";
+    font-size:40px ;
+    margin-top: 7px;
+    margin-left:12px;
+    margin-bottom: 0px;
+    color: rgb(10, 68, 48);
+}
+.non-veg{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 20px;
+    margin-left: 45px;
+    color: rgb(226, 0, 0);
+    font-weight: bolder;
+}
+.veg{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 20px;
+    margin-left: 45px;
+    color: rgb(0, 226, 11);
+    font-weight: bolder;
+}
+.ci{
+    font-family:"nunito";
+    margin-left: 45px;
+    font-size: 18px;
+    width: fit-content;
+}
+.ci p{
+    margin-block: 5px;
+    padding-inline: 15px;
+    padding-block: 2px;
+    border-radius: 10px;
+    background-color: rgba(197, 255, 245, 0.857);
+    font-weight: bolder;
+    color: rgb(0, 72, 48);
+}
+.button{
+    display: flex;
+    gap: 115px;
+    padding-left: 15px;
+    margin-top: 20px;
+}
+.cd{
+    font-family:"nunito";
+    border: none;
+    padding: 10px;
+    background-color: rgb(201, 255, 251);
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bolder;
+    color: rgb(34, 68, 0);
+}
+.locate{
+    font-family:"nunito";
+    border: none;
+    padding: 10px;
+    background-color: rgb(201, 255, 251);
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bolder;
+    color: rgb(34, 68, 0);
+}
