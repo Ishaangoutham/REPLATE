@@ -1,21 +1,4 @@
-/* Force all main containers to full width */
-.container, .hero, section, div[id="body"] {
-    width: 100% !important;
-    max-width: 100vw !important;
-    margin: 0 !important;
-    padding: 10px !important;
-    display: block !important; /* This stops side-by-side columns */
-}
 
-/* Fix the text overlap in the header */
-.navbar, .nav-links {
-    flex-direction: column;
-    height: auto !important;
-}
-#body {
-    background-size: cover !important;
-    flex-direction: column !important;
-}
 @media screen and (max-width: 1024px) {
     .container {
         width: 90%; 
