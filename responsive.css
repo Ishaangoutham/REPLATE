@@ -1,207 +1,42 @@
-/* GLOBAL FIX */
-* {
-    box-sizing: border-box;
-}
 
-body {
-    overflow-x: hidden;
-}
-
-/* TABLET */
 @media screen and (max-width: 1024px) {
-    #body, #body1, #mid, #end {
-        margin: 0 !important;
-        padding: 0 !important;
-        height: auto !important;
-    }
-
-    #container {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    #container img {
-        width: 60% !important;
-        margin: 20px auto !important;
-    }
-
-    #replate {
-        width: 90% !important;
-        text-align: center;
-    }
-
-    #mid1 {
-        flex-wrap: wrap;
-    }
-
-    #d1, #d2, #d3 {
-        width: 45% !important;
-    }
-
-    #end1 {
-        width: 90% !important;
+    .container {
+        width: 90%; 
+        margin: 0 auto;
     }
 }
 
-
-/* MOBILE */
 @media screen and (max-width: 768px) {
-
-    /* RESET SECTIONS */
-    #body, #body1, #mid, #end {
-        margin: 0 !important;
-        padding: 0 !important;
-        height: auto !important;
-    }
-
-    /* NAVBAR FIX */
-    #nav {
-        display: flex !important;
+    .hero, .navbar, .login-container, .features-grid, .footer-content {
         flex-direction: column !important;
-        align-items: center !important;
-        text-align: center;
-    }
-
-    #nav img {
-        margin: 10px 0 !important;
-        width: 70px;
-    }
-
-    #nav a {
-        display: block;
-        margin: 10px 0 !important;
-    }
-
-    #nav div {
-        margin: 10px 0 !important;
-    }
-
-    /* HERO SECTION */
-    #container {
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: center !important;
-    }
-
-    #container img {
-        margin: 0 !important;
-        width: 80% !important;
-    }
-
-    #replate {
-        width: 100% !important;
-        margin: 0 !important;
-        padding: 20px !important;
-        text-align: center;
-    }
-
-    #replate h1 {
-        font-size: 2rem !important;
-    }
-
-    #replate h2 {
-        font-size: 1rem !important;
-    }
-
-    /* JOIN BUTTON */
-    #join {
-        margin: 20px auto !important;
-        display: block;
-    }
-
-    /* MID SECTION */
-    #mid {
-        height: auto !important;
-        padding: 20px 10px;
-    }
-
-    #mid h1 {
-        font-size: 2.5rem !important;
-    }
-
-    #mid1 {
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: center !important;
-    }
-
-    #d1, #d2, #d3 {
-        width: 90% !important;
-        margin: 10px 0 !important;
-    }
-
-    #mid1 h3 {
-        font-size: 2rem !important;
-        margin: 0 !important;
-    }
-
-    #mid1 h4 {
-        font-size: 1rem !important;
-        margin: 0 !important;
-    }
-
-    /* END SECTION */
-    #end {
-        height: auto !important;
-        padding: 20px 10px;
-    }
-
-    #end1 {
-        width: 95% !important;
-        padding: 20px !important;
-    }
-
-    #end1 h2 {
-        font-size: 1.5rem !important;
-        text-align: center;
-    }
-
-    #end1 h3 {
-        font-size: 1rem !important;
-        text-align: center;
-    }
-
-    #end1 div {
-        margin: 0 !important;
         display: flex;
-        flex-direction: column;
-        width: 100%;
+        text-align: center;
+        padding: 20px 10px;
     }
-
-    #end1 div button {
+    .nav-links {
+        display: none;
+    }
+    h1 {
+        font-size: 2rem !important;
+        line-height: 1.2;
+    }
+    h2 {
+        font-size: 1.6rem !important;
+    }
+    .btn, button, .join-us-btn {
         width: 100% !important;
         margin: 10px 0 !important;
+        padding: 15px !important;
+        font-size: 1.1rem !important;
     }
-
-    /* FOOTER */
-    #footer {
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: center !important;
-        text-align: center;
-    }
-
-    #footer div {
-        margin: 10px 0 !important;
-    }
-
-    /* POPUP FIX */
-    #signup {
-        margin-top: 50% !important;
-    }
-
-    #x {
-        top: 20px !important;
-        left: 20px !important;
-    }
-
-    /* IMAGES & INPUT */
     img {
         max-width: 100%;
         height: auto;
+        margin: 10px auto;
     }
-
-    input {
+    input[type="text"], input[type="email"], input[type="password"] {
         width: 100% !important;
+        font-size: 16px; 
+        padding: 12px;
     }
 }
